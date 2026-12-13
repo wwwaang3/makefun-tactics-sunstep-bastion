@@ -1,0 +1,6 @@
+[
+  { "name": "01-cover-forecast.jpg", "query": "?shot=cover-forecast&seed=2026" },
+  { "name": "02-combo-miss-feedback.jpg", "query": "?shot=combo-miss&seed=2026" },
+  { "name": "03-foundry-enemy-turn.jpg", "query": "?shot=enemy-turn&seed=2026" },
+  { "name": "04-victory-debrief.jpg", "query": "?shot=victory&seed=2026" }
+]

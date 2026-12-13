@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sunstep Bastion — Isometric Turn-Based Tactics</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="warRoomShell">
+    <header id="topCommandBar">
+      <div id="opBadge" class="hud-pill"></div>
+      <div id="turnOrderStrip" aria-label="Turn Order Queue"></div>
+      <div class="top-right-controls">
+        <div id="turnBadge" class="hud-pill"></div>
+        <button type="button" id="btnThreat" class="util-btn" title="Toggle Enemy Threat Overlay [H]">Threat [H]</button>
+        <button type="button" id="btnCampaign" class="util-btn" title="24-Operation Campaign Atlas [C]">Campaign [C]</button>
+        <button type="button" id="btnAudio" class="util-btn">Audio: On</button>
+      </div>
+    </header>
+
+    <main id="boardViewport">
+      <canvas id="tacticalCanvas" width="1280" height="720"></canvas>
+      <div id="enemyTurnBanner" class="enemy-banner hidden"></div>
+      <aside id="forecastPlaquette" class="forecast-card hidden"></aside>
+      <section id="combatChronicle" aria-live="polite"></section>
+    </main>
+
+    <footer id="abilityDock"></footer>
+
+    <div id="campaignAtlasModal" class="modal-backdrop hidden"></div>
+    <div id="victoryDebriefLedger" class="modal-backdrop hidden"></div>
+  </div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
